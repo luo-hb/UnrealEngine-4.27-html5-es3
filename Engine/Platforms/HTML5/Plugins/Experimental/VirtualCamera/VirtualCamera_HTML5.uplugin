@@ -1,0 +1,20 @@
+{
+	"FileVersion": 3,
+	"bIsPluginExtension": true,
+	"Modules": [
+		{
+			"Name": "VCamCore",
+			"Type": "Runtime",
+			"BlacklistPlatforms": [
+				"HTML5"
+			]
+		},
+		{
+			"Name": "VCamInput",
+			"Type": "Runtime",
+			"BlacklistPlatforms": [
+				"HTML5"
+			]
+		}
+	]
+}

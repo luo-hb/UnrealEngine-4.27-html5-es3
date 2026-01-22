@@ -1,0 +1,3 @@
+# ignore the unpacked zlib files
+Build/BatchFiles/ThirdParty/zlib/zlib-1.2.8/
+Source/ThirdParty/zlib/v1.2.8/include/

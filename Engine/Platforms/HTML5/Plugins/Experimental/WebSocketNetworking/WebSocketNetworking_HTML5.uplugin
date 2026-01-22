@@ -1,0 +1,15 @@
+{
+	"FileVersion" : 3,
+	"bIsPluginExtension": true,
+	"Modules" :
+	[
+		{
+			"Name" : "WebSocketNetworking",
+			"Type": "Runtime",
+			"LoadingPhase" : "Default",
+			"WhitelistPlatforms": [
+				"HTML5"
+			]
+		}
+	]
+}
